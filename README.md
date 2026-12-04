@@ -4,7 +4,6 @@
 ![Platform](https://img.shields.io/badge/platform-Raspberry%20Pi%20%7C%20Linux-lightgrey.svg)
 ![Homebridge](https://img.shields.io/badge/homebridge-plugin-purple?logo=homebridge&logoColor=white)
 [![homebridge-miot](https://img.shields.io/npm/v/homebridge-miot?label=homebridge-miot)](https://www.npmjs.com/package/homebridge-miot)
-[![GitGuardian](https://img.shields.io/badge/GitGuardian-monitored-blue?logo=gitguardian&logoColor=white)](https://www.gitguardian.com)
 
 Brings the Xiaomi Mi Air Purifier 3H into Apple HomeKit, so you can control it from the Home app, with Siri and with automations. A Raspberry Pi running [Homebridge](https://homebridge.io) and the [`homebridge-miot`](https://github.com/merdok/homebridge-miot) plugin talks to the purifier directly over your local network using the miIO/MIoT protocol. Once set up, it needs neither the Xiaomi cloud nor the Xiaomi Home app.
 
@@ -81,8 +80,6 @@ Plugin installation, the config to merge, the child bridge and pairing are cover
 
 ```
 .
-├── .github/workflows/
-│   └── gitguardian.yml          # Secret scanning (catches leaked tokens)
 ├── deploy/
 │   └── homebridge/
 │       ├── README.md            # Install, configure, pair
