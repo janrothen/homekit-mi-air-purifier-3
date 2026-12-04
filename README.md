@@ -67,10 +67,16 @@ python3 -m venv .venv && .venv/bin/pip install python-miio
 ```
 
 ```bash
-.venv/bin/miiocli genericmiot --ip <purifier-ip> --token <token> info
+.venv/bin/miiocli device --ip <purifier-ip> --token <token> info
 ```
 
-The output should report the model `zhimi.airpurifier.mb3`.
+The output should report the model `zhimi.airpurifier.mb3`. To also read live values (power, PM2.5, temperature, humidity, filter life):
+
+```bash
+.venv/bin/miiocli airpurifiermiot --ip <purifier-ip> --token <token> status
+```
+
+A `FutureWarning` about `functools.partial` on Python 3.13 is harmless.
 
 ## Installation
 
