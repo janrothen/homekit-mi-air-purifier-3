@@ -13,7 +13,7 @@ In HomeKit you get:
 - **Air Quality Sensor**: PM2.5
 - **Temperature** and **Humidity** sensors
 - **Filter Maintenance**: filter life remaining
-- Optional switches for the buzzer, display LED and child lock
+- Optional switch tiles for modes, the buzzer and the display LED, each of which can be hidden (see [Hiding switch tiles](deploy/homebridge/README.md#hiding-switch-tiles))
 
 ## Requirements
 
