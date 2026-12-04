@@ -54,6 +54,27 @@ The child bridge **must** use a different `username` (virtual MAC) and `port` fr
 | Temperature Sensor | Built-in temperature sensor |
 | Humidity Sensor | Built-in humidity sensor |
 | Filter Maintenance | Filter life remaining (%) and change indication |
-| Switches (optional) | Buzzer, LED/display, child lock, mode (toggle with `buzzerControl`, `ledControl`, `childLockControl`, `modeControl`) |
+| Switches (optional) | Mode, buzzer and display LED switches (see below) |
 
-To hide the temperature or humidity tiles, add `"suppressAutoServiceCreation": ["temperature", "relativeHumidity"]` to the device entry.
+## Hiding switch tiles
+
+By default the plugin adds extra switch tiles next to the main accessories. Each one can be turned off with a key in the purifier's entry in `devices[]`:
+
+| Key | Default | Tiles it controls | Recommendation |
+|---|---|---|---|
+| `modeControl` | `true` | **Mode Auto**, **Mode Sleep**, **Mode Favorite**, **Mode None** | `false`: the **Air Purifier** tile already switches between Auto and Manual, so these four tiles only add clutter |
+| `buzzerControl` | `true` | **Buzzer**: turns the beep on button presses on or off | `false`, unless you want to mute the beep from HomeKit |
+| `ledControl` | `true` | **Led**: turns the display on or off | `true`: useful for turning the display off at night |
+| `childLockControl` | `true` | Child lock (no tile appeared for the mb3 in testing) | Leave as is |
+
+Example: hide the mode and buzzer tiles:
+
+```json
+          "pollingInterval": 30,
+          "modeControl": false,
+          "buzzerControl": false
+```
+
+Restart Homebridge afterwards. Hidden tiles disappear from the Home app on their own; no re-pairing is needed.
+
+To also hide the temperature or humidity tiles, add `"suppressAutoServiceCreation": ["temperature", "relativeHumidity"]` to the device entry.

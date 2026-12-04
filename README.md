@@ -13,7 +13,7 @@ In HomeKit you get:
 - **Air Quality Sensor**: PM2.5
 - **Temperature** and **Humidity** sensors
 - **Filter Maintenance**: filter life remaining
-- Optional switches for the buzzer, display LED and child lock
+- Optional switch tiles for modes, the buzzer and the display LED, each of which can be hidden (see [Hiding switch tiles](deploy/homebridge/README.md#hiding-switch-tiles))
 
 ## Requirements
 
@@ -63,14 +63,20 @@ Keep the token out of git. The `.gitignore` excludes `config.json` and `*.token`
 Before touching Homebridge, confirm the token and network path from any machine on the LAN:
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install python-miio
+python3 -m venv .venv && .venv/bin/pip install python-miio "click<8.2"
 ```
 
 ```bash
-.venv/bin/miiocli genericmiot --ip <purifier-ip> --token <token> info
+.venv/bin/miiocli device --ip <purifier-ip> --token <token> info
 ```
 
-The output should report the model `zhimi.airpurifier.mb3`.
+The output should report the model `zhimi.airpurifier.mb3`. To also read live values (power, PM2.5, temperature, humidity, filter life):
+
+```bash
+.venv/bin/miiocli airpurifiermiot --ip <purifier-ip> --token <token> status
+```
+
+A `FutureWarning` about `functools.partial` on Python 3.13 is harmless.
 
 ## Installation
 

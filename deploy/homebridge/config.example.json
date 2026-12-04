@@ -11,10 +11,10 @@
           "deviceId": "<numeric-device-id>",
           "model": "zhimi.airpurifier.mb3",
           "pollingInterval": 15,
-          "buzzerControl": true,
+          "buzzerControl": false,
           "ledControl": true,
           "childLockControl": true,
-          "modeControl": true
+          "modeControl": false
         }
       ],
       "_bridge": {
