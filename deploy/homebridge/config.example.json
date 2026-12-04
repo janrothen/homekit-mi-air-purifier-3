@@ -1,0 +1,28 @@
+{
+  "platforms": [
+    {
+      "platform": "miot",
+      "name": "miot",
+      "devices": [
+        {
+          "name": "Air Purifier",
+          "ip": "192.168.2.164",
+          "token": "<32-hex-character-device-token>",
+          "deviceId": "<numeric-device-id>",
+          "model": "zhimi.airpurifier.mb3",
+          "pollingInterval": 15,
+          "buzzerControl": true,
+          "ledControl": true,
+          "childLockControl": true,
+          "modeControl": true
+        }
+      ],
+      "_bridge": {
+        "name": "Air Purifier Bridge",
+        "username": "0E:4F:67:3A:56:78",
+        "port": 51827,
+        "pin": "<xxx-xx-xxx>"
+      }
+    }
+  ]
+}
