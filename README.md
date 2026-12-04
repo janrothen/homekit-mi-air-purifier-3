@@ -63,7 +63,7 @@ Keep the token out of git. The `.gitignore` excludes `config.json` and `*.token`
 Before touching Homebridge, confirm the token and network path from any machine on the LAN:
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install python-miio
+python3 -m venv .venv && .venv/bin/pip install python-miio "click<8.2"
 ```
 
 ```bash
