@@ -6,7 +6,7 @@
       "devices": [
         {
           "name": "Air Purifier",
-          "ip": "192.168.2.164",
+          "ip": "192.168.2.31",
           "token": "<32-hex-character-device-token>",
           "deviceId": "<numeric-device-id>",
           "model": "zhimi.airpurifier.mb3",
